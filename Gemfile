@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-gem "phlex", "~> 2.0"
+gem "phlex", "~> 2.4"
 gem "commonmarker", "~> 2.10"
 gem "rouge", "~> 5.0"
 gem "nokogiri", "~> 1.19"
