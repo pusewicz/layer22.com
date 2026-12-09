@@ -3,7 +3,7 @@
 source "https://rubygems.org"
 
 gem "phlex", "~> 2.4"
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
 gem "rouge", "~> 5.0"
 gem "nokogiri", "~> 1.19"
 gem "fastimage", "~> 2.4"
