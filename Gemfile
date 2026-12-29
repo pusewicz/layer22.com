@@ -18,7 +18,7 @@ end
 
 group :development, :test do
   gem "rack", "~> 3.2", require: false
-  gem "puma", "~> 8.1", require: false
+  gem "puma", "~> 8.2", require: false
   gem "standard", "~> 1.57", require: false
 end
 
