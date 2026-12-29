@@ -5,7 +5,7 @@ source "https://rubygems.org"
 gem "phlex", "~> 3.1"
 gem "commonmarker", "~> 3.0"
 gem "rouge", "~> 5.0"
-gem "nokogiri", "~> 1.19"
+gem "nokogiri", "~> 1.20"
 gem "fastimage", "~> 2.4"
 gem "zeitwerk", "~> 2.7"
 gem "rake", "~> 13.4", require: false
